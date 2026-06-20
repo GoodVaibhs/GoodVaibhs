@@ -1,4 +1,4 @@
-# Hi, I'm Srujana
+# Hi, I'm Vaibhav
 
 I build small, practical software projects — CLI tools, APIs, and data pipelines — and I'm currently getting into open-source contribution.
 
