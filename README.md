@@ -1,6 +1,6 @@
 # Hi, I'm Vaibhav
 
-I build small, practical software projects — CLI tools, APIs, and data pipelines — and I'm currently getting into open-source contribution.
+I build practical software projects — CLI tools, APIs, and data pipelines — and I'm also into open-source contribution.
 
 ## Featured projects
 
