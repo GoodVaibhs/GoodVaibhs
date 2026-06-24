@@ -13,11 +13,11 @@ I build practical software projects — CLI tools, APIs, and data pipelines — 
 
 ## Open-source contributions
 
-I've been contributing fixes upstream to [DogukanUrker/FlaskBlog](https://github.com/DogukanUrker/FlaskBlog), a Flask-based blogging platform:
+I've been contributing fixes upstream to [DogukanUrker/FlaskBlog](https://github.com/DogukanUrker/FlaskBlog), a Flask-based blogging platform — all merged:
 
-- [#255](https://github.com/DogukanUrker/FlaskBlog/pull/255) — Scoped email verification codes to the user session
-- [#256](https://github.com/DogukanUrker/FlaskBlog/pull/256) — Fixed a crash for anonymous commenters and hardened request logging against log injection (CWE-117)
-- [#257](https://github.com/DogukanUrker/FlaskBlog/pull/257) — Enforced form validation on post creation
+- [#255](https://github.com/DogukanUrker/FlaskBlog/pull/255) — Scoped email verification codes to the user session · **✅ Merged**
+- [#256](https://github.com/DogukanUrker/FlaskBlog/pull/256) — Fixed a crash for anonymous commenters and hardened request logging against log injection (CWE-117) · **✅ Merged**
+- [#257](https://github.com/DogukanUrker/FlaskBlog/pull/257) — Enforced form validation on post creation · **✅ Merged**
 
 ## What I'm doing now
 
